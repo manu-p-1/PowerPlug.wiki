@@ -1,4 +1,4 @@
-# Available Cmdlets as of 0.2.1-Alpha
+# Available Cmdlets as of 0.2.1-alpha
 
 This wiki makes available all list of Cmdlets
 
